@@ -1,6 +1,6 @@
 {
-    "name": "zems/munlite",
-    "description": "Munlite is lite weight php framework",
+    "name": "zems/munlite_cms",
+    "description": "Munlite CMS is a superfast lite weight php cms by Munlite Framework",
     "type": "project",
     "license": "MIT",
     "autoload": {
