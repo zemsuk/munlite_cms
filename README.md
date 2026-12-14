@@ -1,6 +1,6 @@
-# munlite
+# munlite CMS
 
-Munlite is a PHP framework. It's a light weight framework. Ideal for Headless CMS.
+Munlite CMS is a Superfast Light weight Content Management System. It's developed by Munlite PHP framework.  Ideal for Multi-Theme Multi-Language CMS. It's optimised for HTMX &Alpine JS. So it's very fast and responsive.
 
 ## Query Builder Examples (Content Model)
 

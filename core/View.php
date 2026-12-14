@@ -47,7 +47,7 @@ use App\Models\Setting;
 //     }
 // }
 
-function content($view, $data = [], $theme = null)
+function htmx($view, $data = [], $theme = null)
 {
     $viewFile = new View($view, $data, $theme);
     $setting = Setting::select('setting_value')->where('setting_key','=','active_theme')->first();

@@ -203,6 +203,6 @@ class HomeController extends Controller
         ];
         $theme ="Controllers";
         // return content($theme.'/view/mydata', ['data' => $data]);
-        return content('front_end/mydata', ['data' => $data]);
+        return htmx('front_end/mydata', ['data' => $data]);
     }
 }
